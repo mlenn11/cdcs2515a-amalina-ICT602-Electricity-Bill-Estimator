@@ -118,7 +118,7 @@
             android:layout_marginEnd="20dp"
             android:autoLink="web"
             android:gravity="center"
-            android:text="https://github.com/mlenn11"
+            android:text="https://github.com/mlenn11/cdcs2515a-amalina-ICT602-Electricity-Bill-Estimator"
             android:textColorLink="#1A237E"
             android:textSize="16sp"
             app:layout_constraintEnd_toEndOf="parent"
