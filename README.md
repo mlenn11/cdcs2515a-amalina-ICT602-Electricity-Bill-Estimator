@@ -54,7 +54,7 @@ After that, the rebate (0% to 5%) is taken off the total to get your final cost.
 
 ## Demo video
 
-YouTube link: _add your link here_
+YouTube link: https://youtu.be/GFHrGppGTB8
 
 ## Copyright
 
